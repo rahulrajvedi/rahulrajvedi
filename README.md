@@ -13,7 +13,7 @@ Final-year **B.Tech CSE (Cyber Security)** undergraduate building privacy-first 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[Guptchar](https://github.com/rahulrajvedi/guptchar-mesh)** | Offline Wi-Fi WebRTC, Android BLE GATT & Nostr E2EE mesh messenger (ECDH P-256, AES-256-GCM, BIP-340 Schnorr) ([Live Demo](https://rahulrajvedi.github.io/guptchar-mesh/)) | JS (ES6+), WebRTC, Web Crypto, Kotlin, Capacitor
-| [RajvediERP](https://rajvedi-erp.web.app) | Modular coaching & academic ERP with RBAC, attendance, fee ledgers, and SQLi/XSS defenses ([Live Demo](https://rajvedi-erp.web.app)) | HTML, Tailwind CSS, JS, Firebase Hosting |
+| **[RajvediERP](https://rajvedi-erp.web.app)** | Modular coaching & academic ERP with RBAC, attendance, fee ledgers, and SQLi/XSS defenses ([Live Demo](https://rajvedi-erp.web.app)) | HTML, Tailwind CSS, JS, Firebase Hosting |
 | **[Travel Tribe](https://github.com/rahulrajvedi/travel-tribe)** | Regional heritage & educational tourism platform for Bihar cultural circuits ([Live Demo](https://rahulrajvedi.github.io/travel-tribe/)) | HTML5, CSS3, JavaScript |
 ---
 
